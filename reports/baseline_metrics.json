@@ -1,0 +1,20 @@
+{
+  "tfidf": {
+    "ndcg_5": 0.08530910441208199,
+    "ndcg_10": 0.1190719589881663,
+    "recall_10": 0.028070175438596495,
+    "n_profiles_evaluated": 57
+  },
+  "als": {
+    "ndcg_5": 0.0,
+    "ndcg_10": 0.0,
+    "recall_10": 0.0,
+    "n_profiles_evaluated": 0
+  },
+  "two_tower": {
+    "ndcg_5": 0.10381652542048783,
+    "ndcg_10": 0.12638220342295747,
+    "recall_10": 0.02145299145299145,
+    "n_profiles_evaluated": 60
+  }
+}

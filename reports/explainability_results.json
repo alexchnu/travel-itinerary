@@ -1,0 +1,784 @@
+{
+  "heatmap_matrix": [
+    [
+      0.6952345371246338,
+      0.8905214071273804,
+      0.9330508708953857,
+      0.7112857103347778,
+      0.09768902510404587,
+      0.9273648262023926,
+      0.6617664098739624,
+      0.704789400100708,
+      0.22383272647857666,
+      0.8986111879348755,
+      0.2045515477657318,
+      0.761389434337616,
+      0.20867280662059784
+    ],
+    [
+      0.255571573972702,
+      0.39954692125320435,
+      0.5234571099281311,
+      0.48691326379776,
+      0.7829840779304504,
+      0.3346552550792694,
+      0.7632472515106201,
+      0.33033180236816406,
+      0.8455600738525391,
+      0.4107900857925415,
+      0.35917800664901733,
+      0.4759092926979065,
+      0.38057971000671387
+    ],
+    [
+      0.9205238819122314,
+      0.5950223803520203,
+      0.6071529388427734,
+      0.7102862596511841,
+      0.05081070214509964,
+      0.6546745300292969,
+      0.43665069341659546,
+      0.9109825491905212,
+      0.1193801760673523,
+      0.7260178923606873,
+      0.10702115297317505,
+      0.6340104341506958,
+      0.2549614906311035
+    ],
+    [
+      0.5431137084960938,
+      0.4555230736732483,
+      0.5035679936408997,
+      0.7069677114486694,
+      0.8038158416748047,
+      0.34996169805526733,
+      0.4979330897331238,
+      0.5999282598495483,
+      0.7806301116943359,
+      0.4973362982273102,
+      0.3247468173503876,
+      0.6206076741218567,
+      0.6098257303237915
+    ],
+    [
+      0.6219863891601562,
+      0.6771750450134277,
+      0.7595195770263672,
+      0.7195340394973755,
+      0.19293245673179626,
+      0.7074373960494995,
+      0.9201546311378479,
+      0.6796658039093018,
+      0.287956178188324,
+      0.7159736156463623,
+      0.3276805877685547,
+      0.6080623865127563,
+      0.169404536485672
+    ],
+    [
+      0.4664517045021057,
+      0.5613388419151306,
+      0.5128650069236755,
+      0.5104795098304749,
+      0.7490499019622803,
+      0.31297773122787476,
+      0.4403541684150696,
+      0.46021682024002075,
+      0.7088837623596191,
+      0.48668479919433594,
+      0.30696505308151245,
+      0.6662476062774658,
+      0.8823649287223816
+    ],
+    [
+      0.7244439125061035,
+      0.8620465993881226,
+      0.9096575379371643,
+      0.730961799621582,
+      0.07754438370466232,
+      0.9536513686180115,
+      0.6133835315704346,
+      0.7294252514839172,
+      0.21157826483249664,
+      0.9161598086357117,
+      0.17853765189647675,
+      0.757305920124054,
+      0.18974930047988892
+    ],
+    [
+      0.2508738338947296,
+      0.39399445056915283,
+      0.5163877010345459,
+      0.463363379240036,
+      0.7727484703063965,
+      0.33084508776664734,
+      0.7439135313034058,
+      0.32473745942115784,
+      0.8419023752212524,
+      0.3983153700828552,
+      0.3169108033180237,
+      0.4742974638938904,
+      0.344832181930542
+    ],
+    [
+      0.6375156044960022,
+      0.9080883860588074,
+      0.7749284505844116,
+      0.5964526534080505,
+      0.04520551115274429,
+      0.7128591537475586,
+      0.47662463784217834,
+      0.616529107093811,
+      0.14160418510437012,
+      0.7362455129623413,
+      0.16693997383117676,
+      0.6256866455078125,
+      0.2261989712715149
+    ],
+    [
+      0.4983251094818115,
+      0.4484797716140747,
+      0.4507482051849365,
+      0.5250494480133057,
+      0.8080317974090576,
+      0.2737530469894409,
+      0.43646061420440674,
+      0.5257353186607361,
+      0.7531241774559021,
+      0.4634767472743988,
+      0.32182610034942627,
+      0.6493782997131348,
+      0.902255654335022
+    ]
+  ],
+  "heatmap_profiles": [
+    "Cultural Enthusiast",
+    "Foodie",
+    "Outdoor Adventurer",
+    "Family Traveler",
+    "Budget Backpacker",
+    "Luxury Traveler",
+    "History Buff",
+    "Nightlife Seeker",
+    "Photography Enthusiast",
+    "Wellness Traveler"
+  ],
+  "heatmap_types": [
+    "adventure",
+    "art",
+    "culture",
+    "family",
+    "food",
+    "history",
+    "local_experience",
+    "nature",
+    "nightlife",
+    "religion",
+    "shopping",
+    "sports",
+    "wellness"
+  ],
+  "nearest_neighbours": {
+    "Cultural Enthusiast": {
+      "expected_interests": [
+        "culture",
+        "history",
+        "art"
+      ],
+      "top_5": [
+        {
+          "name": "Beadworks",
+          "types": [
+            "culture",
+            "shopping"
+          ],
+          "score": 0.9488,
+          "price_level": 2,
+          "rating": 4.0
+        },
+        {
+          "name": "Painting with a Twist",
+          "types": [
+            "culture"
+          ],
+          "score": 0.9474,
+          "price_level": 2,
+          "rating": 5.0
+        },
+        {
+          "name": "Loop",
+          "types": [
+            "culture",
+            "shopping"
+          ],
+          "score": 0.9463,
+          "price_level": 2,
+          "rating": 4.5
+        },
+        {
+          "name": "Rittenhouse Psychic Readings by Mrs. Lena",
+          "types": [
+            "culture"
+          ],
+          "score": 0.9413,
+          "price_level": 2,
+          "rating": 3.5
+        },
+        {
+          "name": "Independence Seaport Museum",
+          "types": [
+            "culture",
+            "history"
+          ],
+          "score": 0.9412,
+          "price_level": 2,
+          "rating": 4.0
+        }
+      ]
+    },
+    "Foodie": {
+      "expected_interests": [
+        "food",
+        "nightlife",
+        "local_experience"
+      ],
+      "top_5": [
+        {
+          "name": "Night Owls Fast Food",
+          "types": [
+            "food",
+            "local_experience",
+            "nightlife"
+          ],
+          "score": 0.8364,
+          "price_level": 2,
+          "rating": 3.0
+        },
+        {
+          "name": "Bonnie's Capistrano Bar",
+          "types": [
+            "local_experience",
+            "nightlife"
+          ],
+          "score": 0.8208,
+          "price_level": 1,
+          "rating": 4.0
+        },
+        {
+          "name": "Twin Smoke Shoppe",
+          "types": [
+            "local_experience",
+            "nightlife",
+            "shopping"
+          ],
+          "score": 0.8116,
+          "price_level": 2,
+          "rating": 4.5
+        },
+        {
+          "name": "Indian Kitchen Lovash",
+          "types": [
+            "food",
+            "local_experience",
+            "nightlife"
+          ],
+          "score": 0.8107,
+          "price_level": 2,
+          "rating": 3.5
+        },
+        {
+          "name": "ArtBar",
+          "types": [
+            "food",
+            "local_experience",
+            "nightlife"
+          ],
+          "score": 0.8096,
+          "price_level": 2,
+          "rating": 3.0
+        }
+      ]
+    },
+    "Outdoor Adventurer": {
+      "expected_interests": [
+        "nature",
+        "adventure",
+        "scenic"
+      ],
+      "top_5": [
+        {
+          "name": "Wissahickon Valley Trail",
+          "types": [
+            "adventure",
+            "nature"
+          ],
+          "score": 0.9457,
+          "price_level": 2,
+          "rating": 4.5
+        },
+        {
+          "name": "Schuylkill Center For Environmental Education",
+          "types": [
+            "adventure",
+            "culture",
+            "local_experience",
+            "nature"
+          ],
+          "score": 0.9173,
+          "price_level": 2,
+          "rating": 5.0
+        },
+        {
+          "name": "Schuylkill River Trail",
+          "types": [
+            "adventure",
+            "history",
+            "nature"
+          ],
+          "score": 0.9109,
+          "price_level": 2,
+          "rating": 4.5
+        },
+        {
+          "name": "Love Park",
+          "types": [
+            "nature"
+          ],
+          "score": 0.9078,
+          "price_level": 2,
+          "rating": 3.5
+        },
+        {
+          "name": "FDR Park",
+          "types": [
+            "nature"
+          ],
+          "score": 0.9072,
+          "price_level": 2,
+          "rating": 4.0
+        }
+      ]
+    },
+    "Family Traveler": {
+      "expected_interests": [
+        "family",
+        "nature",
+        "food"
+      ],
+      "top_5": [
+        {
+          "name": "Xenos Candy 'N' Gifts",
+          "types": [
+            "food",
+            "shopping"
+          ],
+          "score": 0.8132,
+          "price_level": 1,
+          "rating": 4.0
+        },
+        {
+          "name": "New York Chicken, Lamb Gyro, Falaffel & Rice Food Cart",
+          "types": [
+            "food"
+          ],
+          "score": 0.808,
+          "price_level": 1,
+          "rating": 4.0
+        },
+        {
+          "name": "SPIN - Philadelphia",
+          "types": [
+            "food",
+            "nightlife",
+            "sports"
+          ],
+          "score": 0.8034,
+          "price_level": 2,
+          "rating": 4.0
+        },
+        {
+          "name": "Explorer's Den Steaks and Hoagies",
+          "types": [
+            "food"
+          ],
+          "score": 0.8034,
+          "price_level": 1,
+          "rating": 3.0
+        },
+        {
+          "name": "Blue Cross RiverRink",
+          "types": [
+            "food"
+          ],
+          "score": 0.8022,
+          "price_level": 2,
+          "rating": 4.0
+        }
+      ]
+    },
+    "Budget Backpacker": {
+      "expected_interests": [
+        "local_experience",
+        "nature",
+        "culture"
+      ],
+      "top_5": [
+        {
+          "name": "Papertini Floral & Event Design",
+          "types": [
+            "local_experience",
+            "shopping"
+          ],
+          "score": 0.8953,
+          "price_level": 2,
+          "rating": 5.0
+        },
+        {
+          "name": "Philly Tour Hub",
+          "types": [
+            "local_experience"
+          ],
+          "score": 0.8933,
+          "price_level": 2,
+          "rating": 5.0
+        },
+        {
+          "name": "Joseph Fox Bookshop",
+          "types": [
+            "local_experience",
+            "shopping"
+          ],
+          "score": 0.8891,
+          "price_level": 2,
+          "rating": 4.5
+        },
+        {
+          "name": "ING Rock N' Roll Half Marathon",
+          "types": [
+            "local_experience"
+          ],
+          "score": 0.8865,
+          "price_level": 2,
+          "rating": 4.0
+        },
+        {
+          "name": "Nature's Gallery Florist",
+          "types": [
+            "local_experience",
+            "shopping"
+          ],
+          "score": 0.8816,
+          "price_level": 3,
+          "rating": 4.5
+        }
+      ]
+    },
+    "Luxury Traveler": {
+      "expected_interests": [
+        "food",
+        "wellness",
+        "art"
+      ],
+      "top_5": [
+        {
+          "name": "Sacred Paradise Spa",
+          "types": [
+            "food",
+            "wellness"
+          ],
+          "score": 0.8564,
+          "price_level": 2,
+          "rating": 4.0
+        },
+        {
+          "name": "allong\u00e9e",
+          "types": [
+            "food",
+            "sports",
+            "wellness"
+          ],
+          "score": 0.8184,
+          "price_level": 2,
+          "rating": 4.0
+        },
+        {
+          "name": "CVS Pharmacy",
+          "types": [
+            "food",
+            "shopping",
+            "wellness"
+          ],
+          "score": 0.8151,
+          "price_level": 2,
+          "rating": 2.5
+        },
+        {
+          "name": "Hip Hemp Cafe",
+          "types": [
+            "food",
+            "shopping",
+            "wellness"
+          ],
+          "score": 0.8113,
+          "price_level": 2,
+          "rating": 4.5
+        },
+        {
+          "name": "Rebel Yoga Studio",
+          "types": [
+            "food",
+            "shopping",
+            "wellness"
+          ],
+          "score": 0.8106,
+          "price_level": 3,
+          "rating": 5.0
+        }
+      ]
+    },
+    "History Buff": {
+      "expected_interests": [
+        "history",
+        "religion",
+        "culture"
+      ],
+      "top_5": [
+        {
+          "name": "Fireman's Hall Museum",
+          "types": [
+            "culture",
+            "history"
+          ],
+          "score": 0.9489,
+          "price_level": 2,
+          "rating": 4.5
+        },
+        {
+          "name": "Edgar Allan Poe House",
+          "types": [
+            "culture",
+            "history"
+          ],
+          "score": 0.9483,
+          "price_level": 2,
+          "rating": 4.5
+        },
+        {
+          "name": "Independence Seaport Museum",
+          "types": [
+            "culture",
+            "history"
+          ],
+          "score": 0.9475,
+          "price_level": 2,
+          "rating": 4.0
+        },
+        {
+          "name": "Free Library of Philadelphia - Walnut Street West",
+          "types": [
+            "culture",
+            "history"
+          ],
+          "score": 0.9429,
+          "price_level": 2,
+          "rating": 3.5
+        },
+        {
+          "name": "The African American Museum in Philadelphia",
+          "types": [
+            "culture",
+            "history"
+          ],
+          "score": 0.9389,
+          "price_level": 2,
+          "rating": 3.5
+        }
+      ]
+    },
+    "Nightlife Seeker": {
+      "expected_interests": [
+        "nightlife",
+        "food",
+        "local_experience"
+      ],
+      "top_5": [
+        {
+          "name": "Night Owls Fast Food",
+          "types": [
+            "food",
+            "local_experience",
+            "nightlife"
+          ],
+          "score": 0.8142,
+          "price_level": 2,
+          "rating": 3.0
+        },
+        {
+          "name": "Bonnie's Capistrano Bar",
+          "types": [
+            "local_experience",
+            "nightlife"
+          ],
+          "score": 0.8074,
+          "price_level": 1,
+          "rating": 4.0
+        },
+        {
+          "name": "Twin Smoke Shoppe",
+          "types": [
+            "local_experience",
+            "nightlife",
+            "shopping"
+          ],
+          "score": 0.7995,
+          "price_level": 2,
+          "rating": 4.5
+        },
+        {
+          "name": "Paddy's Old City Pub",
+          "types": [
+            "food",
+            "nightlife"
+          ],
+          "score": 0.7931,
+          "price_level": 1,
+          "rating": 3.5
+        },
+        {
+          "name": "ArtBar",
+          "types": [
+            "food",
+            "local_experience",
+            "nightlife"
+          ],
+          "score": 0.7914,
+          "price_level": 2,
+          "rating": 3.0
+        }
+      ]
+    },
+    "Photography Enthusiast": {
+      "expected_interests": [
+        "scenic",
+        "photography",
+        "art"
+      ],
+      "top_5": [
+        {
+          "name": "Universoul Circus",
+          "types": [
+            "art",
+            "culture"
+          ],
+          "score": 0.9263,
+          "price_level": 2,
+          "rating": 4.0
+        },
+        {
+          "name": "Suzanne Roberts Theater",
+          "types": [
+            "art",
+            "culture"
+          ],
+          "score": 0.9213,
+          "price_level": 2,
+          "rating": 4.5
+        },
+        {
+          "name": "Wonderspaces Philadelphia",
+          "types": [
+            "art",
+            "culture",
+            "shopping"
+          ],
+          "score": 0.9213,
+          "price_level": 2,
+          "rating": 4.5
+        },
+        {
+          "name": "Azuka Theatre",
+          "types": [
+            "art",
+            "culture"
+          ],
+          "score": 0.9185,
+          "price_level": 2,
+          "rating": 5.0
+        },
+        {
+          "name": "Millennium Art Gallery",
+          "types": [
+            "art",
+            "culture",
+            "shopping"
+          ],
+          "score": 0.9185,
+          "price_level": 2,
+          "rating": 4.5
+        }
+      ]
+    },
+    "Wellness Traveler": {
+      "expected_interests": [
+        "wellness",
+        "nature",
+        "food"
+      ],
+      "top_5": [
+        {
+          "name": "Sacred Paradise Spa",
+          "types": [
+            "food",
+            "wellness"
+          ],
+          "score": 0.9004,
+          "price_level": 2,
+          "rating": 4.0
+        },
+        {
+          "name": "allong\u00e9e",
+          "types": [
+            "food",
+            "sports",
+            "wellness"
+          ],
+          "score": 0.8721,
+          "price_level": 2,
+          "rating": 4.0
+        },
+        {
+          "name": "Hip Hemp Cafe",
+          "types": [
+            "food",
+            "shopping",
+            "wellness"
+          ],
+          "score": 0.8709,
+          "price_level": 2,
+          "rating": 4.5
+        },
+        {
+          "name": "Kamals Middle Eastern Specialties",
+          "types": [
+            "food",
+            "wellness"
+          ],
+          "score": 0.8702,
+          "price_level": 1,
+          "rating": 3.5
+        },
+        {
+          "name": "Rebel Yoga Studio",
+          "types": [
+            "food",
+            "shopping",
+            "wellness"
+          ],
+          "score": 0.8683,
+          "price_level": 3,
+          "rating": 5.0
+        }
+      ]
+    }
+  }
+}

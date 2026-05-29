@@ -1,0 +1,86 @@
+{
+  "subsample_protocol": {
+    "description": "NDCG@k against ~15 sampled positives from training pair generator (tight ground truth)",
+    "als": {
+      "ndcg_5": 0.0,
+      "ndcg_10": 0.0,
+      "recall_10": 0.0,
+      "note": "cold-start failure on unseen profiles"
+    },
+    "tfidf": {
+      "ndcg_5": 0.0853,
+      "ndcg_10": 0.1191,
+      "recall_10": 0.0281
+    },
+    "two_tower_v1_baseline": {
+      "ndcg_5": 0.087,
+      "ndcg_10": 0.122,
+      "recall_10": 0.026
+    },
+    "two_tower_v2_improved_data": {
+      "ndcg_5": 0.106,
+      "ndcg_10": 0.149
+    },
+    "two_tower_v3_dual_loss_FINAL": {
+      "ndcg_5": 0.148,
+      "ndcg_10": 0.1618,
+      "recall_10": 0.0304
+    }
+  },
+  "retrieval_protocol": {
+    "description": "NDCG@k against ALL valid attractions (loose ground truth, hundreds-thousands of relevant items)",
+    "tfidf": {
+      "ndcg_5": 0.8738,
+      "ndcg_10": 0.88,
+      "per_template": {
+        "Outdoor Adventurer": 1.0,
+        "History Buff": 1.0,
+        "Nightlife Seeker": 0.9829,
+        "Budget Backpacker": 0.9795,
+        "Cultural Enthusiast": 0.9521,
+        "Foodie": 0.905,
+        "Wellness Traveler": 0.8571,
+        "Family Traveler": 0.6993,
+        "Luxury Traveler": 0.6849,
+        "Photography Enthusiast": 0.6769
+      }
+    },
+    "two_tower_v2_mnrl_only": {
+      "ndcg_5": 0.8797,
+      "ndcg_10": 0.8706,
+      "per_template": {
+        "Nightlife Seeker": 1.0,
+        "Outdoor Adventurer": 0.9937,
+        "Luxury Traveler": 0.9926,
+        "Photography Enthusiast": 0.9914,
+        "Foodie": 0.9702,
+        "Wellness Traveler": 0.9542,
+        "History Buff": 0.8763,
+        "Family Traveler": 0.7521,
+        "Budget Backpacker": 0.6667,
+        "Cultural Enthusiast": 0.6
+      }
+    },
+    "two_tower_v3_dual_loss_FINAL": {
+      "ndcg_5": 0.8534,
+      "ndcg_10": 0.8616,
+      "per_template": {
+        "Photography Enthusiast": 1.0,
+        "Wellness Traveler": 1.0,
+        "History Buff": 1.0,
+        "Outdoor Adventurer": 0.9658,
+        "Luxury Traveler": 0.9307,
+        "Family Traveler": 0.7897,
+        "Cultural Enthusiast": 0.7547,
+        "Nightlife Seeker": 0.7328,
+        "Foodie": 0.6938,
+        "Budget Backpacker": 0.6667
+      }
+    }
+  },
+  "thesis_target_ndcg_5": 0.7,
+  "final_model": "two_tower_v3_dual_loss",
+  "final_ndcg_5_subsample": 0.148,
+  "final_ndcg_5_retrieval": 0.8534,
+  "target_achieved": true
+}

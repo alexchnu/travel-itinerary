@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RouteWise — Travel Itinerary Generator</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,700;1,9..144,300&family=Manrope:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- Leaflet -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-mark">✦</span>
+        <span class="logo-text">RouteWise</span>
+      </div>
+      <p class="tagline">AI-powered travel itineraries</p>
+    </div>
+  </header>
+
+  <!-- Main layout -->
+  <main class="app-layout">
+
+    <!-- Left panel -->
+    <aside class="left-panel" id="leftPanel">
+
+      <!-- Input form -->
+      <section class="form-section" id="formSection">
+        <h2 class="panel-title">Plan your trip</h2>
+
+        <form id="tripForm" class="trip-form">
+          <div class="form-group">
+            <label for="profileText">Tell us about yourself</label>
+            <textarea
+              id="profileText"
+              name="profileText"
+              rows="4"
+              placeholder="e.g. I love history, museums, and good food. I prefer a moderate pace and a medium budget…"
+              required
+            ></textarea>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="city">City</label>
+              <input type="text" id="city" name="city" value="Philadelphia" placeholder="Philadelphia" />
+            </div>
+            <div class="form-group">
+              <label for="days">Days</label>
+              <select id="days" name="days">
+                <option value="1">1 day</option>
+                <option value="2">2 days</option>
+                <option value="3" selected>3 days</option>
+                <option value="4">4 days</option>
+                <option value="5">5 days</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="pace">Pace</label>
+              <select id="pace" name="pace">
+                <option value="relaxed">Relaxed (2-3/day)</option>
+                <option value="moderate" selected>Moderate (4/day)</option>
+                <option value="intensive">Intensive (5-6/day)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="budget">Daily budget ($)</label>
+              <input type="number" id="budget" name="budget" value="100" min="0" max="10000" step="10" />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="startDate">Start date</label>
+            <input type="date" id="startDate" name="startDate" />
+          </div>
+
+          <button type="submit" class="btn-generate" id="generateBtn">
+            <span class="btn-text">Generate Itinerary</span>
+            <span class="btn-loader" aria-hidden="true"></span>
+          </button>
+        </form>
+      </section>
+
+      <!-- Itinerary panel (hidden until generated) -->
+      <section class="itinerary-section" id="itinerarySection" hidden>
+        <div class="itinerary-header">
+          <h2 class="panel-title" id="itineraryTitle">Your Itinerary</h2>
+          <button class="btn-back" id="backBtn" title="New search">← New trip</button>
+        </div>
+
+        <!-- Day filter pills -->
+        <div class="day-pills" id="dayPills"></div>
+
+        <!-- Day plans -->
+        <div class="days-container" id="daysContainer"></div>
+      </section>
+    </aside>
+
+    <!-- Right panel: map -->
+    <div class="map-panel">
+      <div id="map"></div>
+      <div class="map-legend" id="mapLegend" hidden>
+        <span class="legend-title">Days</span>
+        <div id="legendItems"></div>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- Loading overlay -->
+  <div class="loading-overlay" id="loadingOverlay" hidden>
+    <div class="loading-content">
+      <div class="loading-animation">
+        <div class="loading-dots">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+      <p class="loading-text">Crafting your itinerary…</p>
+    </div>
+  </div>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>

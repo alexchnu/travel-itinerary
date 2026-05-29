@@ -1,0 +1,194 @@
+{
+  "noise_sensitivity": {
+    "clean": 0.8917858039711231,
+    "typos_10pct": 0.8813530332539165,
+    "typos_20pct": 0.8379853716653481,
+    "truncated_30pct": 0.7721793254755406,
+    "irrelevant_prefix": 0.8484758568000851,
+    "minimal_keywords_only": 0.9169441076600151
+  },
+  "data_size_sensitivity": {
+    "n=10": 0.8479889937088112,
+    "n=25": 0.895079543316506,
+    "n=50": 0.8917858039711231,
+    "n=100": 0.8892812821234459,
+    "n=200": 0.8983505170529843,
+    "n=500": 0.9102456028233831
+  },
+  "edge_cases": {
+    "empty_string": {
+      "ndcg_5": 0.6309297535714575,
+      "top_5_types": [
+        [
+          "culture"
+        ],
+        [
+          "local_experience",
+          "food",
+          "shopping"
+        ],
+        [
+          "nightlife",
+          "culture",
+          "local_experience",
+          "food"
+        ],
+        [
+          "culture",
+          "local_experience",
+          "sports"
+        ],
+        [
+          "art",
+          "culture",
+          "local_experience",
+          "shopping"
+        ]
+      ],
+      "score_range": [
+        0.1911,
+        0.1794
+      ]
+    },
+    "single_word": {
+      "ndcg_5": 1.0,
+      "top_5_types": [
+        [
+          "culture"
+        ],
+        [
+          "culture"
+        ],
+        [
+          "culture"
+        ],
+        [
+          "culture"
+        ],
+        [
+          "culture",
+          "shopping"
+        ]
+      ],
+      "score_range": [
+        0.7443,
+        0.7219
+      ]
+    },
+    "very_long": {
+      "ndcg_5": 1.0,
+      "top_5_types": [
+        [
+          "culture",
+          "history"
+        ],
+        [
+          "history"
+        ],
+        [
+          "history"
+        ],
+        [
+          "history"
+        ],
+        [
+          "religion",
+          "history"
+        ]
+      ],
+      "score_range": [
+        0.7975,
+        0.7868
+      ]
+    },
+    "foreign_language": {
+      "ndcg_5": 1.0,
+      "top_5_types": [
+        [
+          "art",
+          "culture",
+          "shopping"
+        ],
+        [
+          "art",
+          "culture",
+          "shopping"
+        ],
+        [
+          "culture",
+          "wellness"
+        ],
+        [
+          "culture",
+          "wellness"
+        ],
+        [
+          "art",
+          "culture",
+          "shopping"
+        ]
+      ],
+      "score_range": [
+        0.3415,
+        0.3321
+      ]
+    },
+    "contradictory": {
+      "ndcg_5": 0.9469024295259745,
+      "top_5_types": [
+        [
+          "nightlife",
+          "food"
+        ],
+        [
+          "nightlife",
+          "food"
+        ],
+        [
+          "nightlife",
+          "food"
+        ],
+        [
+          "nightlife",
+          "food"
+        ],
+        [
+          "nightlife",
+          "food"
+        ]
+      ],
+      "score_range": [
+        0.8373,
+        0.829
+      ]
+    },
+    "numeric_gibberish": {
+      "ndcg_5": 0.6797310500037655,
+      "top_5_types": [
+        [
+          "local_experience",
+          "food"
+        ],
+        [
+          "local_experience",
+          "food"
+        ],
+        [
+          "local_experience",
+          "food"
+        ],
+        [
+          "local_experience",
+          "food"
+        ],
+        [
+          "food"
+        ]
+      ],
+      "score_range": [
+        0.6989,
+        0.6423
+      ]
+    }
+  }
+}

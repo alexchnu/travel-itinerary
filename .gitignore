@@ -1,0 +1,14 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Raw Yelp dataset (exceeds GitHub 100MB file limit; download separately)
+data/raw/
+
+# OS / editor
+.DS_Store
